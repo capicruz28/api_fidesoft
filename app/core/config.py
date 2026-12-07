@@ -33,6 +33,8 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "30"))
     REFRESH_TOKEN_EXPIRE_DAYS: int = int(os.getenv("REFRESH_TOKEN_EXPIRE_DAYS", "7"))
     ALGORITHM: str = os.getenv("ALGORITHM", "HS256")
+    # API Key para integración de tipo de cambio (solo endpoints que la declaren)
+    TIPO_CAMBIO_API_KEY: str = os.getenv("TIPO_CAMBIO_API_KEY", "")
 
     # Environment
     ENVIRONMENT: Literal["development", "production"] = os.getenv("ENVIRONMENT", "development")

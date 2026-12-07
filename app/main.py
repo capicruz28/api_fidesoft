@@ -214,6 +214,7 @@ async def debug_env():
         "db_port": settings.DB_PORT,
         "db_password_set": bool(settings.DB_PASSWORD),
         "secret_key_set": bool(settings.SECRET_KEY),
+        "tipo_cambio_api_key_set": bool(settings.TIPO_CAMBIO_API_KEY),
     }
 
 if __name__ == "__main__":

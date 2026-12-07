@@ -15,6 +15,7 @@ from app.api.v1.endpoints import (
     aplicaciones,
     cliente_conexiones,
     conexion,
+    tipo_cambio,
 )
 
 api_router = APIRouter()
@@ -107,4 +108,10 @@ api_router.include_router(
     conexion.router,
     prefix="/conexion",
     tags=["Conexión (Apps)"]
+)
+
+api_router.include_router(
+    tipo_cambio.router,
+    prefix="/tipo-cambio",
+    tags=["Tipo Cambio"]
 )
